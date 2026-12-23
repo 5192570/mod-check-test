@@ -1,6 +1,6 @@
 {
-  "id": "check-test-untested",
-  "name": "Check test 2: another version",
+  "id": "check-test-missing",
+  "name": "Check test 3: a part that does not exist",
   "description": "Only for testing. It changes nothing you can see.",
   "version": "1.0.0",
   "author": "5192570",
@@ -9,7 +9,7 @@
   "kind": "style",
   "component": "tessel-dock",
   "tessel": [
-    "0.1.0-41"
+    "0.1.0-53"
   ],
   "tessel_mods": "0.1.0"
 }

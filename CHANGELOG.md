@@ -2,4 +2,4 @@
 
 ## 1.0.0
 
-Test case 2 of 3.
+Test case 3 of 3.
