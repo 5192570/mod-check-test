@@ -1,4 +1,2 @@
 /* Full opacity is what the clock has anyway, so nothing changes. */
 .tessel-dock-clock-time { opacity: 1; }
-/* There is no such part. */
-.tessel-dock-imaginary-part { opacity: 1; }
