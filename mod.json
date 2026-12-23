@@ -1,7 +1,7 @@
 {
-  "id": "check-test-newer",
-  "name": "Check test 1: needs a newer tessel-mods",
-  "description": "Only for testing. It asks for a tessel-mods that does not exist yet.",
+  "id": "check-test-untested",
+  "name": "Check test 2: another version",
+  "description": "Only for testing. It changes nothing you can see.",
   "version": "1.0.0",
   "author": "5192570",
   "repository": "https://github.com/5192570/mod-check-test",
@@ -9,7 +9,7 @@
   "kind": "style",
   "component": "tessel-dock",
   "tessel": [
-    "0.1.0-53"
+    "0.1.0-41"
   ],
-  "tessel_mods": "99.0"
+  "tessel_mods": "0.1.0"
 }
