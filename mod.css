@@ -1,0 +1,2 @@
+/* Full opacity is what the clock has anyway, so nothing changes. */
+.tessel-dock-clock-time { opacity: 1; }

@@ -1,0 +1,15 @@
+{
+  "id": "check-test-untested",
+  "name": "Check test 2: another version",
+  "description": "Only for testing. It changes nothing you can see.",
+  "version": "1.0.0",
+  "author": "5192570",
+  "repository": "https://github.com/5192570/mod-check-test",
+  "license": "GPL-3.0-or-later",
+  "kind": "style",
+  "component": "tessel-dock",
+  "tessel": [
+    "0.1.0-41"
+  ],
+  "tessel_mods": "0.1.0"
+}
